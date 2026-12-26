@@ -6,7 +6,7 @@ To segment customers into categories using RFM (Recency, Frequency, Monetary) an
 
 ## Workflow
 
-Used Excel to conduct the RFM analysis. Cleaned (removed duplicate rows, empty rows, errors) and standardized (changed data types, column names) anonymized sales data by e-commerce company Olist using Power Query. Created a pivot table tracking total purchases, most recent purchase date, and total revenue per unique customer id. Assigned RFM scores between numbers 1 - 10 using PERCENTRANK.INC and splitting those scores into customer segments using a lookup table and VLOOKUP. Created pivot tables and charts tracking share of customers per customer segment, revenue per customer segment, etc.
+Used Excel to conduct the RFM analysis. Cleaned (removed duplicate rows, empty rows, errors) and standardized (changed data types, column names) anonymized sales data by e-commerce company Olist using Power Query. Created a pivot table tracking total purchases, most recent purchase date, and total revenue per unique customer id. Assigned RFM scores between numbers 1 - 10 using PERCENTRANK.INC and splitting those scores into customer segments using a lookup table and XLOOKUP. Created pivot tables and charts tracking share of customers per customer segment, revenue per customer segment, etc.
 
 ## Insights
 
